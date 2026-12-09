@@ -10,19 +10,19 @@ NC='\033[0m'   # No Color – återställ
 
 #Header
 echo -e "${CYAN}=========================="
-echo -e "+------------------------+"
-echo -e "+------- ${RED}NEO-flat${CYAN} -------+"
-echo -e "+------- ${PURPLE}:Binrae:${CYAN} -------+"
-echo -e "+------------------------+"
+echo -e "+-x--------------------x-+"
+echo -e "+--x--- ${GREEN}epicfetch${CYAN} ----x--+"
+echo -e "+-x--- ${PURPLE}:by_Binrae:${CYAN} ----x-+"
+echo -e "+--x------------------x--+"
 echo -e "==========================${NC}"
 echo ""
 
 #Output
-echo -e "${ORANGE}[---${RED}R${ORANGE}andom.${RED}A${ORANGE}ccess.${RED}M${ORANGE}emory---]${NC}"
+echo -e "${ORANGE}[---${GREEN}R${ORANGE}andom.${GREEN}A${ORANGE}ccess.${GREEN}M${ORANGE}emory---]${NC}"
 lshw -short -C memory | grep "/0/1/" | awk '{$1=$2=""; print "slot " NR ":" $0}'
 echo ""
-echo -e "${ORANGE}[---${RED}G${ORANGE}raphics.${RED}P${ORANGE}rocessing.${RED}U${ORANGE}nit---]${NC}"
+echo -e "${ORANGE}[---${GREEN}G${ORANGE}raphics.${GREEN}P${ORANGE}rocessing.${GREEN}U${ORANGE}nit---]${NC}"
 lshw -C display | grep -E "^ *(product|version|clock):" | sed -e 's/^ *//' -e 's/product/model/' -e 's/clock/clockrate/'
 echo ""
-echo -e "${ORANGE}[---${RED}C${ORANGE}entral.${RED}P${ORANGE}rocessing.${RED}U${ORANGE}nit---]${NC}"
+echo -e "${ORANGE}[---${GREEN}C${ORANGE}entral.${GREEN}P${ORANGE}rocessing.${GREEN}U${ORANGE}nit---]${NC}"
 lshw -C cpu | grep -E "^ *(product|version|clock):" | sed -e 's/^ *//' -e 's/product/model/' -e 's/size/clockrate/'
