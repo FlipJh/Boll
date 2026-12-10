@@ -9,19 +9,15 @@ ORANGE='\033[1;38;5;208m'
 NC='\033[0m'   # No Color – återställ
 
 #Banner
-#echo -e cat ART4.txt
+#echo -e cat ASCII/ART4.txt
 echo ""
 echo ""
-##Rainbow->##awk '{print "\033["31+NR%6"m" $0 "\033[0m"}' ART.txt   
-awk '{print "\033[31m" $0 "\033[0m"}' ART.txt
+##Rainbow->##awk '{print "\033["31+NR%6"m" $0 "\033[0m"}' ASCII/ART.txt   
+awk '{print "\033[31m" $0 "\033[0m"}' ASCII/ART.txt
 ##cat ART4.txt 
 echo ""
 echo ""
-echo ""
-echo ""
-echo ""
-echo ""
-awk '{print "\033[31m" $0 "\033[0m"}' ARTv2.txt
+##awk '{print "\033[31m" $0 "\033[0m"}' ASCII/ARTv2.txt
 echo ""
 echo ""
 
