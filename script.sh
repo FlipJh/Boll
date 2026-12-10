@@ -8,13 +8,21 @@ PURPLE='\033[1;35m'
 ORANGE='\033[1;38;5;208m'
 NC='\033[0m'   # No Color – återställ
 
-#Header
-echo -e "${CYAN}=========================="
-echo -e "+-x--------------------x-+"
-echo -e "+--x--- ${GREEN}epicfetch${CYAN} ----x--+"
-echo -e "+-x--- ${PURPLE}:by_Binrae:${CYAN} ----x-+"
-echo -e "+--x------------------x--+"
-echo -e "==========================${NC}"
+#Banner
+#echo -e cat ART4.txt
+echo ""
+echo ""
+##Rainbow->##awk '{print "\033["31+NR%6"m" $0 "\033[0m"}' ART.txt   
+awk '{print "\033[31m" $0 "\033[0m"}' ART.txt
+##cat ART4.txt 
+echo ""
+echo ""
+echo ""
+echo ""
+echo ""
+echo ""
+awk '{print "\033[31m" $0 "\033[0m"}' ARTv2.txt
+echo ""
 echo ""
 
 #Output
